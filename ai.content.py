@@ -1,0 +1,5 @@
+topic = input("Topic enti: ")
+print("AI post idea for:", topic) 
+print("1. 5 tips about", topic)
+print("2. beginner mistakes in", topic)
+print("3. how to learn", topic, "in 7 days")
